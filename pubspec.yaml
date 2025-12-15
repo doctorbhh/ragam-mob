@@ -1,0 +1,45 @@
+name: ragam_mobile
+description: "A new Flutter project."
+
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.1.0
+  phosphor_flutter: ^2.1.0 # Closest to Lucide icons
+  cached_network_image: ^3.3.0
+  flutter_animate: ^4.5.0 # For animations like tailwind-animate
+  flutter_inappwebview: ^6.0.0
+  hetu_script: ^0.4.2+1
+  otp: ^3.1.0 # For generating the TOTP code
+  base32: ^2.1.0 # Helper for the secret key
+
+  # State Management (Matches Context API)
+  flutter_riverpod: ^2.4.9
+
+  # Audio & Background (Matches HTML Audio + Electron Main Process)
+  just_audio: ^0.9.36
+  just_audio_background: ^0.0.1-beta.11
+  audio_service: ^0.18.12
+
+  # Data & Network (Matches fetch & ytdl)
+  dio: ^5.4.0
+  youtube_explode_dart: ^2.0.2 # Native Dart YouTube extractor (No yt-dlp needed!)
+  webview_flutter: ^4.4.2 # For Spotify Login
+  shared_preferences: ^2.2.2 # For local storage
+  http: ^1.2.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
